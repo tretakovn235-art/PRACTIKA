@@ -1,0 +1,77 @@
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 32px;
+  align-items: start;
+}
+.list { display: flex; flex-direction: column; gap: 16px; }
+.item {
+  display: flex;
+  gap: 20px;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 16px;
+  align-items: center;
+}
+.img { width: 110px; height: 110px; object-fit: cover; border-radius: 8px; }
+.info { flex: 1; }
+.itemHeader { display: flex; justify-content: space-between; margin-bottom: 12px; font-weight: 600; font-size: 18px; }
+.delBtn { border: none; background: transparent; font-size: 20px; cursor: pointer; color: var(--text-muted); }
+.bottomRow { display: flex; align-items: center; gap: 20px; }
+.counter { display: flex; align-items: center; border: 1px solid var(--border-color); border-radius: 8px; }
+.cntBtn { width: 36px; height: 36px; border: none; background: transparent; cursor: pointer; font-size: 18px; }
+.cntVal { width: 36px; text-align: center; font-weight: 600; }
+.price { font-size: 24px; font-weight: 700; }
+.orderBox {
+  background: var(--bg-card);
+  padding: 28px;
+  border-radius: 16px;
+  border: 1px solid var(--border-color);
+}
+.orderTitle { font-size: 28px; font-weight: 700; margin-bottom: 16px; }
+.summaryRow { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 24px; }
+.totalSum { font-size: 36px; font-weight: 700; }
+.form { display: flex; flex-direction: column; gap: 12px; }
+.input { padding: 14px; border-radius: 8px; border: 1px solid var(--border-color); background: #fff; }
+.orderBtn {
+  margin-top: 8px;
+  padding: 16px;
+  border: none;
+  border-radius: 8px;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+}
+.orderBtn:disabled { opacity: 0.6; cursor: not-allowed; }
+.err { color: crimson; font-size: 13px; }
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: grid;
+  place-items: center;
+  z-index: 100;
+}
+.modal {
+  background: var(--primary);
+  color: #fff;
+  padding: 32px;
+  border-radius: 16px;
+  max-width: 440px;
+  position: relative;
+}
+.closeModal {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 22px;
+  cursor: pointer;
+}
+@media (max-width: 960px) {
+  .layout { grid-template-columns: 1fr; }
+}

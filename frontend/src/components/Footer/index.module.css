@@ -1,0 +1,22 @@
+.mapBox {
+  background: linear-gradient(135deg, #1B4332 0%, #2D6A4F 100%);
+  color: #fff;
+  padding: 28px 32px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+.mapBox p {
+  margin-top: 6px;
+  opacity: 0.85;
+  font-size: 14px;
+}
+.mapBadge {
+  background: var(--accent-sale);
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 14px;
+}
